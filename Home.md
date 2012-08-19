@@ -1,3 +1,4 @@
 ### How To's
 
 * [Limit max count of nested fields](https://github.com/ryanb/nested_form/wiki/How-To:-Limit-max-count-of-nested-fields)
+* [Custom nested form builders](https://github.com/ryanb/nested_form/wiki/How-To:-Custom-nested-form-builders)

@@ -5,3 +5,4 @@
 * [HTML5 validation in hidden fields](https://github.com/ryanb/nested_form/wiki/How-To:-HTML5-validation-in-hidden-fields)
 * [Add multiples fields with one click](https://github.com/ryanb/nested_form/wiki/How-To:-Add-multiples-fields-with-one-click)
 * [Set object to blueprint](https://github.com/ryanb/nested_form/wiki/How-To:-Set-object-to-blueprint)
+* [Render nested fields inside a table](https://github.com/ryanb/nested_form/wiki/How-To:-Render-nested-fields-inside-a-table)

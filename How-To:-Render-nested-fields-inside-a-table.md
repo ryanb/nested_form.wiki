@@ -17,7 +17,7 @@ By default `fields_for` inside `nested_form_for` adds `<div class="fields">` wra
 </table>
 ```
 
-Note: You need to specify id field. Otherwise form_for will insert it between after `</tr>`.
+Note: You need to specify id field. Otherwise fields_for will insert it after `</tr>`.
 
 Also you need to override default behavior of inserting new subforms into your form using javascript:
 

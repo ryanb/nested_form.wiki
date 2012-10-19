@@ -27,3 +27,5 @@ window.nestedFormEvents.insertFields = function(content, assoc, link) {
   return $(content).insertBefore($tr);
 }
 ```
+
+A similar technique can be used for lists, for compatibility with a jQuery UI sortable list.

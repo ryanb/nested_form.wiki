@@ -22,7 +22,7 @@ Note: You need to specify id field. Otherwise fields_for will insert it after `<
 Also you need to override default behavior of inserting new subforms into your form using javascript:
 
 ```javascript
-window.nestedFormEvents.insertFields = function(content, assoc, link) {
+window.nestedFormEvents.prototype.insertFields = function(content, assoc, link) {
   var $tr = $(link).closest('tr');
   return $(content).insertBefore($tr);
 }

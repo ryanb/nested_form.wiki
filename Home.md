@@ -6,3 +6,4 @@
 * [Add multiples fields with one click](https://github.com/ryanb/nested_form/wiki/How-To:-Add-multiples-fields-with-one-click)
 * [Set object to blueprint](https://github.com/ryanb/nested_form/wiki/How-To:-Set-object-to-blueprint)
 * [Render nested fields inside a table](https://github.com/ryanb/nested_form/wiki/How-To:-Render-nested-fields-inside-a-table)
+* [Integrating with client_side_validations](https://github.com/ryanb/nested_form/wiki/Integrating-with-client_side_validations)

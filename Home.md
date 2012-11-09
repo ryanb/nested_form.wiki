@@ -7,4 +7,4 @@
 * [Set object to blueprint](https://github.com/ryanb/nested_form/wiki/How-To:-Set-object-to-blueprint)
 * [Render nested fields inside a table](https://github.com/ryanb/nested_form/wiki/How-To:-Render-nested-fields-inside-a-table)
 * [Integrating with client_side_validations](https://github.com/ryanb/nested_form/wiki/Integrating-with-client_side_validations)
-* [Add fields with pre defined values](https://github.com/ryanb/nested_form/wiki/How-To:-Add-fields-with-pre-defined-values-(jQuery))
+* [Add fields with pre-defined values](https://github.com/ryanb/nested_form/wiki/How-To:-Add-fields-with-pre-defined-values)

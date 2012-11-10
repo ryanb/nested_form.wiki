@@ -1,8 +1,8 @@
 ```ruby
-def custom_nested_form_for(*args)
+def custom_nested_form_for(*args, &block)
   options = args.extract_options!.reverse_merge(:builder => CustomNestedFormBuilder)
   form_for(*(args << options)) do |f|
-    yield(f).to_s << after_nested_form_callbacks
+    capture(f, &block).to_s << after_nested_form_callbacks
   end
 end
 ```

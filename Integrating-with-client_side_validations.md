@@ -1,6 +1,6 @@
-As of [#211](https://github.com/ryanb/nested_form/pull/211), client_side_validations can tell what fields you specify in your nested_form blueprints, and will therefore automatically generate javascript validators for them. As of [bcardarella/client_side_validations#421](https://github.com/bcardarella/client_side_validations/pull/421), client_side_validations can match those validators to new items added by nested fields. So integration looks like this:
+As of [#211](https://github.com/ryanb/nested_form/pull/211), client_side_validations can tell what fields you specify in your nested_form blueprints, and will therefore automatically generate javascript validators for them. As of [#199](https://github.com/ryanb/nested_form/issues/199), client_side_validations can match those validators to new items added by nested fields. So integration looks like this:
 
-1. Install and set up client_side_validations (> 3.2.1) and nested_form (> 0.3.0). If you're using simple_form or formtastic, make sure to also install and configure client_side_validations-simple_form or client_side_validations-formtastic.
+1. Install and set up client_side_validations and nested_form (> 0.3.1). If you're using simple_form or formtastic, make sure to also install and configure client_side_validations-simple_form or client_side_validations-formtastic.
 
 2. Make sure your form builder is set up properly in client_side_validations. Depending on your form builder, you may need some js like this:
 ```

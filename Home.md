@@ -8,4 +8,4 @@
 * [Render nested fields inside a table](https://github.com/ryanb/nested_form/wiki/How-To:-Render-nested-fields-inside-a-table)
 * [Integrating with client_side_validations](https://github.com/ryanb/nested_form/wiki/Integrating-with-client_side_validations)
 * [Add fields with pre-defined values](https://github.com/ryanb/nested_form/wiki/How-To:-Add-fields-with-pre-defined-values)
-* [Handle removed items when submitting form with AJAX](https://github.com/ryanb/nested_form/wiki/Handle-removed-items-when-submitting-form-with-AJAX)
+* [Handle AJAX form submissions](https://github.com/ryanb/nested_form/wiki/Handle-AJAX-form-submissions)

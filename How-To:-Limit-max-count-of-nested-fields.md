@@ -3,7 +3,7 @@ This script hides or show 'Add new' link depending on how many nested fields are
 ```javascript
 $(function() {
   var fieldsCount,
-      maxFieldsCount = 5,
+      maxFieldsCount = 4,
       $addLink = $('a.add_nested_fields');
   
   function toggleAddLink() {

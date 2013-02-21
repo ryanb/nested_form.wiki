@@ -5,7 +5,7 @@ To remove this parameter when removed fields are hided you could use the followi
 ```javascript
 jQuery(function ($) {
   $(document).on('nested:fieldRemoved', function (event) {
-    $('[required]', event.field).remoteAttr('required');
+    $('[required]', event.field).removeAttr('required');
   });
 });
 ```

@@ -30,4 +30,4 @@ window.NestedFormEvents.prototype.insertFields = function(content, assoc, link) 
 
 A similar technique can be used for lists, for compatibility with a jQuery UI sortable list.
 
-If you are using simple_form add the :wrapper => false option to the surrounding simple_nested_form_for call, otherwise it gets overwritten by the :wrapper => nil default
+If you are using simple_form then add the :wrapper => false option to the surrounding simple_nested_form_for call, otherwise it gets overwritten by the :wrapper => nil default.

@@ -12,7 +12,7 @@ At some point you may want to use nested_form with an AJAX form. Maybe you have 
       end
 ```
 
-For the JavaScript, we will listen for the success event of the AJAX call and replace the form with our newly render form partial. In order for this to work correctly, we need to have a containing element for our for so that we can simply replace the content of that element with our new form.
+For the JavaScript, we will listen for the success event of the AJAX call and replace the form with our newly render form partial. In order for this to work correctly, we need to have a containing element for our form so that we can simply replace the content of that element with our new form.
 
 ```javascript
       $("#my_form").on("ajax:success", function(e, data, status, xhr) {

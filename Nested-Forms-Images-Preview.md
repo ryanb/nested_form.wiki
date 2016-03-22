@@ -1,6 +1,6 @@
 In documentation hasn't been specified how to preview/show images after upload. The solution is very easy.
 
-From the form helper object, you should be able to access the model object and the url your looking for like this:
+From the form helper object, you should be able to access the model object:
 
 `<%= image_tag f.object.image_url(:thumb) %>`
 

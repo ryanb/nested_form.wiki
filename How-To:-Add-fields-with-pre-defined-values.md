@@ -47,6 +47,13 @@ $("#paycheck_planner_form").on("nested:fieldAdded", function(event) {
   return name_field.val($(event.link).data('predefined-name'));
 });
 ```
+or
+```javascript
+$ ->
+  $('#paycheck_planner_form').on 'nested:fieldAdded', (event) ->
+    name_field = event.field.find('.name')
+    name_field.val $(event.link).data('predefined-name')
+```
 This code is listening for nested:fieldAdded, you could also listen for nested:fieldAdded:model (where model is the name of your model, in our case it would be nested:fieldAdded:credit_cards, useful if you have multiple nested forms on the page and want to have different functionality). This code is finding the field by the class we added to our view (.name), and setting the value of that field to the 'data-predefined-name' we set for each link_to_add in the view. If you still want to add a blank field, simply don't define the 'data-predefined-name' the link_to_add.
 
 This is a very basic example, only setting one pre-defined field. If needed, you could modify the code to pre-define as many fields as needed.

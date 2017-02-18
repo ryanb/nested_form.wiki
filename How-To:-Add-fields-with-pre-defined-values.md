@@ -24,10 +24,9 @@ What we are doing here is passing another variable (the link variable, which is 
 
 Next, we are going to make a few minor modifications to your nested form code in your view:
 ```erb
-<%= f.inputs 'Credit Cards' do %>
-  <%= f.semantic_fields_for :credit_cards do |credit_card_form| %>
+  <%= f.fields_for :credit_cards do |credit_card_form| %>
     <div>
-      <%= credit_card_form.input :name, :input_html => { :class => 'name' } %>
+      <%= credit_card_form.input :name, :class => 'name' %>
       <%= credit_card_form.link_to_remove 'Remove', :confirm => 'Are you sure you want to remove this credit card?' %>
     </div>
   <% end %>
@@ -35,7 +34,6 @@ Next, we are going to make a few minor modifications to your nested form code in
     <%= f.link_to_add 'Visa', :credit_cards, :'data-predefined-name' => 'Visa' %>
     <%= f.link_to_add 'Discover', :credit_cards, :'data-predefined-name' => 'Discover' %>
   </div>
-<% end %>
 ```
 The two items to note here are:
 * We added a class to the name input, called name (this will be used to find the field)
